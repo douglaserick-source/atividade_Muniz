@@ -1,0 +1,61 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil do Aluno</title>
+</head>
+<body>
+
+    <a href="{% url 'alunos:lista' %}" class="btn"> Voltar para a lista</a>
+
+    <hr>
+
+    <h1>Perfil do Aluno</h1>
+
+    <ul>
+        <li><strong>Nome Completo:</strong> João Ricardo Muniz</li>
+        <li><strong>Matrícula:</strong> 202400159</li>
+        <li><strong>Curso:</strong> Desenvolvimento de Sistemas</li>
+        <li><strong>Data de Nascimento:</strong> 15/05/2005</li>
+        <li><strong>E-mail:</strong> joao.muniz@escola.com</li>
+        <li><strong>Status:</strong> Ativo</li>
+    </ul>
+
+    <hr>
+
+    <h3>Histórico de Notas</h3>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Disciplina</th>
+                <th>Nota</th>
+                <th>Frequência</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Lógica de Programação</td>
+                <td>9.5</td>
+                <td>100%</td>
+            </tr>
+            <tr>
+                <td>Banco de Dados</td>
+                <td>8.0</td>
+                <td>92%</td>
+            </tr>
+            <tr>
+                <td>Desenvolvimento Web</td>
+                <td>10.0</td>
+                <td>98%</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p>
+        <button type="button">Editar Perfil</button>
+        <button type="button">Gerar Boletim (PDF)</button>
+    </p>
+
+</body>
+</html>
